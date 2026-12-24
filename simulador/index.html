@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Esta página cambió de lugar</title>
+<!-- Generada por 05_herramientas/reenvio_campus.py. No editar a mano. -->
+<script>
+// …/higiene-manos/simulador/<puerta> → la misma puerta en el campus, con el acceso del curso
+(function () {
+  var m = location.pathname.match(/\/simulador(?:\/(.*))?$/); if (!m) return;
+  var q = new URLSearchParams(location.search); if (!q.has('acceso') && !q.has('curso')) q.set('curso', 'higiene-manos');
+  location.replace('https://campus-sst.pages.dev/' + (m[1] || '') + '?' + q + location.hash);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F4F7FB;color:#1B2633;
+font-family:Arial,Helvetica,sans-serif;line-height:1.5;text-align:center;padding:20px;box-sizing:border-box}
+main{background:#fff;border-radius:18px;padding:28px 24px;max-width:460px;box-shadow:0 4px 18px rgba(31,78,121,.14)}
+h1{color:#1F4E79;font-size:1.4rem;margin:0 0 8px}a{display:inline-block;margin:14px 4px 0;background:#1F4E79;color:#fff;
+text-decoration:none;font-weight:700;border-radius:12px;padding:12px 20px}
+</style>
+</head>
+<body>
+<main>
+<h1>Esta página cambió de lugar</h1>
+<p>El simulador de este curso ahora está en el Campus de Simulación SST.</p>
+<a href="https://campus-sst.pages.dev/?curso=higiene-manos">Abrir el simulador</a>
+<a href="/higiene-manos/">Ir al curso</a>
+</main>
+</body>
+</html>
